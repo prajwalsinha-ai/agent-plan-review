@@ -1,0 +1,7 @@
+{
+  "name": "agent-plan-review",
+  "description": "Elephant drafts the plan, goldfish tear it apart, human approves before implementation",
+  "version": "0.1.0",
+  "author": { "name": "Prajwal Sinha" },
+  "skills": ["./skills/elephant", "./skills/goldfish-review"]
+}
