@@ -1,0 +1,11 @@
+{
+  "name": "agent-plan-review",
+  "owner": { "name": "Prajwal Sinha" },
+  "plugins": [
+    {
+      "name": "agent-plan-review",
+      "source": "./",
+      "description": "Spec drafting and zero-context adversarial review skills"
+    }
+  ]
+}
